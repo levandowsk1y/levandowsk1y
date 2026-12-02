@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./aurora.svg" alt="Animated violet and teal aurora" width="960">
+  <img src="./tesseract.svg" alt="Rotating neon tesseract" width="920">
 </p>
