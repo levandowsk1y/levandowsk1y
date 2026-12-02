@@ -1,16 +1,18 @@
-## Hi there 👋
+<h1 align="center">Hey, I’m -tor1</h1>
+<p align="center"><strong>C# desktop apps for Windows · Python bots and automation</strong></p>
 
-<!--
-**levandowsk1y/levandowsk1y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+| :--- | :--- |
+| **[ScreenBeat](https://github.com/levandowsk1y/ScreenBeat)** | A Windows 11 desktop island for music, notifications, and mouse battery status. |
+| **[ZapretTori](https://github.com/levandowsk1y/ZapretTori)** | A Windows interface for running and switching Zapret strategies without a console window. |
+
+### What I build
+
+- **C#** — Desktop apps and utilities for Windows.
+- **Python** — Telegram bots and scripts that automate everyday tasks.
+
+[Browse my repositories →](https://github.com/levandowsk1y?tab=repositories)
