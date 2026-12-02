@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./tesseract.svg" alt="Rotating neon tesseract" width="920">
+  <img src="./pixel-flight.svg" alt="Pixel ship flying across the GitHub contribution grid" width="920">
 </p>
