@@ -1,6 +1,6 @@
 <h1 align="center">-tor1</h1>
 
-<p align="center">I build Windows apps in C# and Telegram bots and automation tools in Python.</p>
+<p align="center">I build Windows apps in C# .</p>
 
 <p align="center">
   <br><br><br><br><br>
